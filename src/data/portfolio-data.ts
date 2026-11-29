@@ -17,10 +17,10 @@ import {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "#home", iconName: "home" },
-  { label: "About", href: "#about", iconName: "user" },
-  { label: "Skills", href: "#skills", iconName: "code" },
-  { label: "Projects", href: "#projects", iconName: "folder" },
-  { label: "Contact", href: "#contact", iconName: "mail" },
+  { label: "About", href: "#about", iconName: "about" },
+  { label: "Skills", href: "#skills", iconName: "skills" },
+  { label: "Projects", href: "#projects", iconName: "projects" },
+  { label: "Contact", href: "#contact", iconName: "contact" },
 ];
 
 // ==============================
