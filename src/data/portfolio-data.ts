@@ -309,6 +309,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     githubUrl: "https://github.com/Siddhant368/FoodDash",
     liveDemoUrl: "https://fooddashsidd.vercel.app/",
   },
+   
 
   {
     id: "pgmitra",
@@ -342,6 +343,167 @@ export const PROJECTS_DATA: ProjectItem[] = [
     githubUrl: "https://github.com/Siddhant368/Pg-Mitra",
     liveDemoUrl: "https://pg-mitra-sidd.vercel.app/",
   },
+
+  {
+    id: "image-gallery",
+    title: "Image Gallery",
+    category: "Image Gallery Platform",
+    filterCategories: ["Full Stack", "Frontend"],
+
+    description:
+      "A modern image gallery application providing a clean interface to explore and manage images.",
+
+    fullDescription:
+      "Image Gallery is a web-based project focused on presenting and organizing images through a modern gallery interface. It provides an engaging visual browsing experience with a clean and responsive design.",
+
+    features: [
+      "Image gallery interface",
+      "Image browsing",
+      "Visual content presentation",
+      "Responsive design",
+    ],
+
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Web Development",
+    ],
+
+    iconType: "education",
+    githubUrl: "https://github.com/Siddhant368",
+    liveDemoUrl: "https://image-gallery-six-ruddy.vercel.app/",
+  },
+
+  {
+    id: "netflix-clone",
+    title: "Netflix Clone",
+    category: "Entertainment Platform",
+    filterCategories: ["Frontend"],
+
+    description:
+      "A Netflix-inspired streaming platform interface featuring a modern entertainment browsing experience.",
+
+    fullDescription:
+      "Netflix Clone is a frontend web development project inspired by the Netflix streaming platform. It focuses on recreating an entertainment-oriented interface with modern layouts and responsive design.",
+
+    features: [
+      "Netflix-inspired UI",
+      "Entertainment browsing interface",
+      "Movie and series presentation",
+      "Responsive layout",
+    ],
+
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+    ],
+
+    iconType: "restaurant",
+    githubUrl: "https://github.com/Siddhant368",
+    liveDemoUrl: "https://netflix-clone-sidd.vercel.app/",
+  },
+
+  {
+    id: "agentforge",
+    title: "AgentForge AI",
+    category: "AI & Automation Platform",
+    filterCategories: ["Full Stack", "Backend"],
+
+    description:
+      "An AI-powered automation platform designed to build and manage intelligent workflows using modern AI technologies.",
+
+    fullDescription:
+      "AgentForge AI is an AI and automation platform combining a Next.js frontend with a Python FastAPI backend. It explores AI agents, intelligent workflow management and AI-powered automation using modern AI development technologies.",
+
+    features: [
+      "AI-powered automation",
+      "Intelligent workflow management",
+      "AI agent integration",
+      "Python FastAPI backend",
+      "OpenAI integration",
+    ],
+
+    technologies: [
+      "Next.js 15",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "OpenAI",
+    ],
+
+    iconType: "education",
+    githubUrl: "https://github.com/Siddhant368/AgentForge",
+    liveDemoUrl: "https://agent-forge-drab-two.vercel.app/",
+  },
+
+  {
+    id: "devnotes",
+    title: "DevNotes",
+    category: "Developer Productivity Platform",
+    filterCategories: ["Full Stack", "Frontend"],
+
+    description:
+      "A developer-focused platform designed to organize programming notes and technical learning resources.",
+
+    fullDescription:
+      "DevNotes is a developer productivity project focused on organizing technical knowledge and programming notes through a dedicated web interface.",
+
+    features: [
+      "Developer notes interface",
+      "Programming knowledge organization",
+      "Technical learning resources",
+      "Clean user interface",
+    ],
+
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React.js",
+      "Tailwind CSS",
+    ],
+
+    iconType: "education",
+    githubUrl: "https://github.com/Siddhant368",
+    liveDemoUrl: "https://devnotes-gilt.vercel.app/",
+  },
+
+  {
+    id: "pgmitra-admin",
+    title: "PG Mitra Admin Dashboard",
+    category: "PG Management Admin Platform",
+    filterCategories: ["Full Stack", "Backend"],
+
+    description:
+      "An admin dashboard for managing PG properties, owners, students and hostel management operations.",
+
+    fullDescription:
+      "PG Mitra Admin Dashboard is an administrative interface for the PG Mitra management platform. It provides centralized administration for managing PG properties and overseeing platform operations.",
+
+    features: [
+      "Admin authentication",
+      "PG property management",
+      "Owner management",
+      "Student management",
+      "Room and bed management",
+      "Administrative dashboard",
+    ],
+
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "NestJS",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
+
+    iconType: "pg",
+    githubUrl: "https://github.com/Siddhant368/Pg-Mitra",
+    liveDemoUrl: "https://adminmitra.vercel.app/login",
+  },
+
 ];
 
 // ==============================
